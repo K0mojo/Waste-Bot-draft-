@@ -220,4 +220,4 @@ async def meme(ctx):
     await ctx.send(embed=embed)
 
 
-bot.run("")
+bot.run("Token_de_su_bot_aqui")
