@@ -13,7 +13,7 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 
 voz = pyttsx3.init()
 
-GIPHY_API_KEY = "ywmpyIIOmdJdr0wksKv30klWyMDKWskw"
+GIPHY_API_KEY = "Token_de_Giphy_aqui"
 
 @bot.event
 async def on_ready():
